@@ -1,3 +1,23 @@
+function daniels_ship () {
+    ghost = sprites.create(img`
+        . . . . . . . f f . . . . . . . 
+        . . . . . . f 9 9 f . . . . . . 
+        . . . . . . f 1 1 f . . . . . . 
+        . . . . . f 9 9 9 9 f . . . . . 
+        . . . . . f 1 1 1 1 f . . . . . 
+        . . . . . f 1 f f 1 f . . . . . 
+        . . . . . f 1 f f 1 f . . . . . 
+        . . . . f 1 1 f f 1 1 f . . . . 
+        . . . f 1 1 1 9 9 1 1 1 f . . . 
+        . . f 1 1 1 1 9 9 1 1 1 9 f . . 
+        . f 1 9 1 1 1 1 1 1 1 1 9 1 f . 
+        f 1 1 9 1 1 1 1 1 1 1 1 9 1 1 f 
+        f 1 1 9 f 1 1 1 1 1 1 f 9 1 1 f 
+        . f f f f 1 1 f f 1 1 f f f f . 
+        . . . . f f f f f f f f . . . . 
+        . . . . . . . . . . . . . . . . 
+        `, SpriteKind.Player)
+}
 function Summon_starship (Star_Ship_3: Sprite) {
     Scout_alien_ship = sprites.create(img`
         . . . . . . . . . . . . . . . . 
@@ -54,6 +74,7 @@ function Summon_starship (Star_Ship_3: Sprite) {
 }
 let Starship_3: Sprite = null
 let Scout_alien_ship: Sprite = null
+let ghost: Sprite = null
 scene.setBackgroundImage(img`
     ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
     ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
