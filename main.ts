@@ -72,6 +72,75 @@ function Summon_starship (Star_Ship_3: Sprite) {
         ....................................
         `, SpriteKind.Player)
 }
+function set_menu_background (menu: Image) {
+    game.splash("in a planet far far away")
+    game.setDialogFrame(img`
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        fffffffffffffffffffff1ffffffffffffffffffffffffffffffffffffffffff
+        fffffffffffffffffffffffffffffffffffffff1ffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        fffffffffffffffffffffffffffffffffffffffffffffffffffffff1ffffffff
+        ff2fffffffffffffffffffffffffffffffffffffffffffffffffff111fffffff
+        ffffffff1ffffffffffffffffffffffffffffffffffffffffffffff1ffffffff
+        fffffff111fffffffffffffffffffffffffffffffffffffffffffff1ffffffff
+        ffffffff1fffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffff1fffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffff1fffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffff5fffffffffffffffffffffff
+        fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1ffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffff1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        fffffffffffffffffffffffff1ffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        fffffffffffffffffffff1ffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffff1fffffffffffffffffffff
+        ffffffffffffffffffffffffff2fffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffff2fff2fffffffffffffffffffffffff1fffffff
+        ffffffffffffffffffffffffffffff2ffffffffffffffffffffffff111ffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffff1fffffff
+        f5ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffff99ffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffff11ffffffffffffffffffffffffffffffffff
+        fffffffffffffffffffffffffff9999fffffffffffffffffffffffffffffffff
+        fffffffffffffffffffffffffff1111fffffffffffffffffffffffffffffffff
+        fffffffffffffffffffffffffff1ff1fffffffffffffffffffffffffffffffff
+        fffffffffffffffffffffffffff1ff1fffffffffffffffffffffffffffffffff
+        ffffff1fffffffffffffffffff11ff11ffffffffffffffffffffffffffffffff
+        fffffffffffffffffffffffff11199111ffffffffffffffff2ffffffff5fffff
+        ffffffffffffffffffffffff1111991119ffffffffffffffffffffffffffffff
+        fffffffffffffffffffffff191111111191fffffffffffffffffffffffffffff
+        ffffffffffffffffffffff11911111111911ffffffffffffffffffffffffffff
+        ffffffffffffffffffffff119f111111f911ffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffff11ff11ffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffff5fffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        fffff5ffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        fffffffffffffffffffffffffffffff5ffffffffffffffffffffffffffffffff
+        fffffffffff1ffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        `)
+}
 let Starship_3: Sprite = null
 let Scout_alien_ship: Sprite = null
 let ghost: Sprite = null
